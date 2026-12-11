@@ -8,7 +8,7 @@
 
 I'm a software developer with commercial experience in C++ development and a degree in Computer Science and Econometrics, specializing in Information Security.
 
-I enjoy implementing new features, improving existing code and solving practical programming problems. I'm currently exploring embedded systems and automotive software development.
+I enjoy implementing new features, improving existing code and solving practical programming problems. In my free time, I expand my knowledge of embedded systems and automotive software development through Vector's e-learning courses.
 
 ## Technologies & tools
 
@@ -26,6 +26,10 @@ I enjoy implementing new features, improving existing code and solving practical
 A player-to-player trading system developed in C++, featuring offline shops, item search, in-memory caching and purchase handling.
 
 **Technologies:** C++, Python, MySQL
+
+## Certifications
+
+[![Cisco Ethical Hacker](https://img.shields.io/badge/Cisco-Ethical_Hacker-049FD9?style=flat-square&logo=cisco&logoColor=white)](https://www.credly.com/badges/49a2987b-822d-4e28-aef5-caa876ac1f1d/public_url)
 
 ---
 
