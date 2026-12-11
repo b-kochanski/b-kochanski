@@ -1,16 +1,32 @@
-## Hi there 👋
+<h1 align="center">Bartosz Kochański</h1>
 
-<!--
-**b-kochanski/b-kochanski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>C++ Developer | Python &amp; SQL</b>
+</p>
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software developer with commercial experience in C++ development and a degree in Computer Science and Econometrics, specializing in Information Security.
+
+I enjoy implementing new features, improving existing code and solving practical programming problems. I'm currently exploring embedded systems and automotive software development.
+
+## Technologies & tools
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-526575?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square)
+
+## Featured project
+
+### [Player Shop System](https://github.com/b-kochanski/Player-Shop-System)
+
+A player-to-player trading system developed in C++, featuring offline shops, item search, in-memory caching and purchase handling.
+
+**Technologies:** C++, Python, MySQL
+
+---
+
+<p align="center">Open to software development opportunities.</p>
