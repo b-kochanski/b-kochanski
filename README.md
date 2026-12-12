@@ -10,7 +10,7 @@ I'm a software developer with commercial experience in C++ development and a deg
 
 Currently working as a freelance software developer through [![Useme](https://img.shields.io/badge/Useme-635BFF?style=flat-square)](https://useme.com), with over 30 completed projects.
 
-I enjoy implementing new features, improving existing code and solving practical programming problems. In my free time, I expand my knowledge of embedded systems and automotive software development through Vector's e-learning courses.
+I enjoy building new features, improving existing code, and solving practical programming problems. I’m currently learning Qt by building a game patcher. In my free time, I’m exploring embedded systems and automotive software development through Vector’s e-learning courses.
 
 ## Technologies & tools
 
