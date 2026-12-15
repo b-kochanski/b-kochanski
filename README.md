@@ -29,7 +29,7 @@ A player-to-player trading system developed in C++, featuring offline shops, ite
 
 **Technologies:** C++, Python, MySQL
 
-### [Game Patcher](https://github.com/b-kochanski/Game-Patcher) — Work & Learn in progress
+### [Game Patcher](https://github.com/b-kochanski/Game-Patcher) - Work & Learn in progress
 
 A desktop game update application developed in C++ and Qt Quick as a personal learning project. Focused on manifest-based updates, file integrity verification, HTTP communication and integration between C++ and QML.
 
